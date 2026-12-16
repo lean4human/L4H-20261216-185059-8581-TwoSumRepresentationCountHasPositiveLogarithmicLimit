@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-185059-8581-TwoSumRepresentationCountHasPositiveLogarithmicLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fda1394bdf3c86b7b7bcc826d70e2148f9da059e6dda03b099d04b866fa7f5dd",
+      "source": {
+        "revision": "fdbd5270ff4a064f6c47ae0827abfd5629532db7",
+        "path": "README.md",
+        "sha256": "df5fd875a1d133576501151918591b3d442009d2d4474ffddec577ecc0a05340",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed p. 131, paragraph immediately after equation (7).",
+        "prior_credit": "Paul Erdős posed the existence question in his 1956 paper and explicitly restated it with a positive limit in 1959. The Erdős Problems index records it as Problem 66. Formal Conjectures restates the same existence question in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite set $A$ of positive integers and a real constant $c>0$ such that\n\n$$\\lim_{n\\to\\infty}\\frac{r_A(n)}{\\log n}=c\\,?$$\n\nHere $r_A(n)$ counts ordered representations as a sum of two elements of $A$. The limit is over all natural numbers tending to infinity.",
+          "title": "Can two-term sum representations grow like a positive multiple of the natural logarithm? (Erdős Problem 66)",
+          "value": "Fixes the quantifier over positive limits and the ordered count on the full sequence of integers. It makes precise the distinction between logarithmic order of growth and convergence to a positive multiple of the logarithm."
+        },
+        "zh": {
+          "statement": "是否存在由正整数组成的无限集合 $A$ 和实常数 $c>0$，使得\n\n$$\\lim_{n\\to\\infty}\\frac{r_A(n)}{\\log n}=c\\,?$$\n\n这里 $r_A(n)$ 计数由 $A$ 的两个元素组成的有序表示。极限沿全体自然数取得。",
+          "title": "二元和表示数与自然对数之比能否趋于正数？（埃尔德什第 66 题）",
+          "value": "明确极限可以是任意正数，并固定沿全体自然数取极限的有序表示数。该题区分表示数具有对数增长阶与其对数比值收敛到正数这两种结论。"
+        }
+      }
+    }
+  }
 }
